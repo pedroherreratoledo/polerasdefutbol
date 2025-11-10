@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda de Poleras de Fútbol</title>
+
+<style>
+/* --- ESTILOS GENERALES --- */
+body {
+  background-color: #f2f2f2;
+  font-family: 'Arial', sans-serif;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- ENCABEZADO --- */
+header {
+  background: linear-gradient(to right, #004d98, #a50044, #ffffff, #1e1e1e, #004170);
+  color: black;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* --- CONTENEDOR DE LAS POLERAS --- */
+.container {
+  width: 90%;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+/* --- TARJETAS DE PRODUCTO --- */
+.card {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+}
+
+/* --- IMÁGENES --- */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: #e0e0e0;
+}
+
+/* --- TÍTULO DEL PRODUCTO --- */
+.card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #111;
+}
+
+/* --- BOTÓN DE COMPRA --- */
+.card a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #004d98;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  background-color: #a50044;
+}
+
+/* --- RESPONSIVE PARA CELULAR --- */
+@media (max-width: 768px) {
+  header {
+    font-size: 22px;
+    padding: 20px;
+  }
+  .card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 12px;
+  }
+  .card h3 {
+    font-size: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  ⚽ Tienda de Poleras de Fútbol ⚽
+</header>
+
+<div class="container">
+
+  <!-- Cada .card representa una polera -->
+  <div class="card">
+    <img src="https://escudofavorito.com/cdn/shop/files/IMG-6772_800x.png?v=1746272695" alt="FC Barcelona x Cactus Jack">
+    <h3>Polera FC Barcelona x Cactus Jack - $24.000 Talla:M</h3>
+    <a href="https://www.instagram.com/p/DQXX1llEein/?utm_source=ig_web_copy_link&igsh=MXg2ZWZ4cXQ2aWZobg==" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://assets-es.imgfoot.com/media/cache/800x800/real-madrid-away-2006-2007.jpg" alt="Real Madrid 2009 Ronaldo">
+    <h3>Polera Real Madrid 2009 Ronaldo - $29.000 Talla:M</h3>
+    <a href="https://www.instagram.com/p/DQXYWR3kQVh/?utm_source=ig_web_copy_link&igsh=d242MzEwZ2xueDFj" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://imbictoz.com/wp-content/uploads/2025/01/camiseta-real-madrid-primera-equipacion-2025-2026.jpg" alt="PSG Visita">
+    <h3>Polera Real Madrid 2025 - $24.000 Talla:S</h3>
+    <a href="https://www.instagram.com/p/DQXYMG0kTzn/?utm_source=ig_web_copy_link&igsh=c3JueGxtNnNxaGN4" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://sinergiastore.cl/wp-content/uploads/2025/01/Photoroom_000_20250125_005406.jpg" alt="Polera PSG">
+    <h3>Polera PSG - $23.000 Talla:S</h3>
+    <a href="https://www.instagram.com/p/DQXYDIGEaRn/?utm_source=ig_web_copy_link&igsh=Ymh5MjUyZXRsemQ2" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://i.pinimg.com/736x/37/57/75/3757759185f166285aa27fdd29239890.jpg" alt="Polera AC Milan">
+    <h3>Polera Real Madrid Dragon - $23.000 Talla:M</h3>
+    <a href="https://www.instagram.com/p/DQXXZnVEUTj/?utm_source=ig_web_copy_link&igsh=Y2xnamxiaXN6cWp1" target="_blank">Comprar</a>
+  </div>
+
+  <!-- Resto de poleras -->
+  <div class="card">
+    <img src="https://soccerpost.com/cdn/shop/files/ScreenShot2024-08-01at10.07.24AM_clipped_rev_1.png?v=1722521350" alt="Polera Juventus">
+    <h3>Polera Arsenal - $22.000 Talla:L</h3>
+    <a href="https://www.instagram.com/p/DQXXQAfkTlI/?utm_source=ig_web_copy_link&igsh=bGdhMTcwc2liMGhn" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://down-cl.img.susercontent.com/file/cn-11134207-7ras8-mcwy924sx02kae" alt="Polera Chelsea">
+    <h3>Polera Betis Antony - $27.000 Talla:M</h3>
+    <a href="https://www.instagram.com/p/DQXXGwTETAe/?utm_source=ig_web_copy_link&igsh=MXc2YTB0ZGpod3VwaA==" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://assets.adidas.com/images/w_600,f_auto,q_auto/38ac0ccf5b104bd980013857c257f636_faec/Camiseta_Visitante_Messi_Inter_Miami_CF_25-26_Negro_JI6821_db01_laydown.tiff.jpg" alt="Polera Manchester United">
+    <h3>Polera Inter Miami Messi - $25.000 Talla:S</h3>
+    <a href="https://www.instagram.com/p/DQXW9I2kfaw/?utm_source=ig_web_copy_link&igsh=cGduY2I4cWkyMzgz" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://images.stockx.com/images/Puma-x-Pleasures-AC-Milan-2023-24-Light-Version-Authentic-Jersey-Multicolor.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1709926471" alt="Polera Inter de Milán">
+    <h3>Polera AC Milan x Pleasures - $24.000 Talla:M</h3>
+    <a href="https://www.instagram.com/p/DQXWyrbEd4t/?utm_source=ig_web_copy_link&igsh=MTc0cjc1eXpidzkwNw==" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://imbictoz.com/wp-content/uploads/2024/06/camiseta-real-madrid-negra.jpeg" alt="Polera Bayern Múnich">
+    <h3>Polera Real Madrid Negra - $22.000 Talla:L</h3>
+    <a href="https://www.instagram.com/p/DQXWjnwkUU2/?utm_source=ig_web_copy_link&igsh=MTdkOGJ6YjZpdDQzdw==" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://acdn-us.mitiendanube.com/stores/004/358/419/products/b04d218a1-2c0bf53229b46886ba16839159319144-1024-1024-cfcb9008534c92011d17123805869333-1024-1024.webp" alt="Polera Arsenal">
+    <h3>Polera Real Madrid Rosada - $22.000 Talla:S</h3>
+    <a href="https://www.instagram.com/p/DQXWa4AEXol/?utm_source=ig_web_copy_link&igsh=a2l1cXU0azF6czQz" target="_blank">Comprar</a>
+  </div>
+
+
+
+
+</body>
+</html>
